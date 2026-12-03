@@ -99,3 +99,4 @@ Azure service at the image.
   domain, add `fastapi.middleware.cors.CORSMiddleware`.
 
 
+
