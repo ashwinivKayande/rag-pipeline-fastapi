@@ -18,6 +18,8 @@ COPY . .
 
 # Directory for uploaded PDFs (mount a volume here on Azure if you want persistence)
 RUN mkdir -p /app/data
+ENV HF_HOME=/tmp/hf
+RUN chmod -R 777 /app
 
 EXPOSE 8000
 
